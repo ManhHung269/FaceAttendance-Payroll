@@ -1,0 +1,6 @@
+2025-09-28,E001,23:36,23:36,0,0.0
+PAYROLL: Manh Hung (E001) - 2025-09-28: 23:36 to 23:36 (0 hours worked, $0.00 earned)
+2025-09-28,E002,23:51,23:51,0,0.0
+PAYROLL: Manh Hung (E002) - 2025-09-28: 23:51 to 23:51 (0 hours worked, $0.00 earned)
+2025-09-28,E003,23:51,23:51,0,0.0
+PAYROLL: Manh Hung 2 (E003) - 2025-09-28: 23:51 to 23:51 (0 hours worked, $0.00 earned)
